@@ -1,4 +1,4 @@
-# JSX Clipscript — Complete Production Recipe Library
+# Clipscript — Complete Production Recipe Library
 
 - **Total Production Recipes:** 2123
 - **Specialized Studios:** 12

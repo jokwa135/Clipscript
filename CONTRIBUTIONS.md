@@ -1,6 +1,6 @@
-# Contributing to JSX Clipscript
+# Contributing to Clipscript
 
-Thank you for your interest in contributing to **JSX Clipscript** ([https://clipscript.jsxcreatives.com](https://clipscript.jsxcreatives.com)), maintained by **[JSX Creatives](https://www.jsxcreatives.com)**.
+Thank you for your interest in contributing to **Clipscript** ([https://clipscript.jsxcreatives.com](https://clipscript.jsxcreatives.com)), maintained by **[JSX Creatives](https://www.jsxcreatives.com)**.
 
 This document outlines the standards, recipe schema, and submission workflow for adding new production prompt scripts, camera motion rigs, or studio templates to the library.
 
